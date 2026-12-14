@@ -1,0 +1,26 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "SigmaOS-theme-sync-Wiki"
+kind = "documentation"
+version = "1.0.0"
+format = "source"
+id = "SigmaOS-theme-sync-Wiki"
+license = "GPL-3.0-or-later"
+description = "Wiki documentation repository for SigmaOS-theme-sync"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["wiki-documentation"]
+depends_on = ["SigmaOS-theme-sync"]
+
+[maturity]
+status = "Stable"
+test_evidence = "Wiki pages published to GitHub"
+next_milestone = "Maintained"
