@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-sync-wiki-maintenance
-description: Maintain SigmaOS-theme-sync-Wiki (sigmaos): Wiki documentation repository for SigmaOS-theme-sync
+description: "Maintain SigmaOS-theme-sync-Wiki (sigmaos): Wiki documentation repository for SigmaOS-theme-sync"
 ---
 
 # SigmaOS-theme-sync-Wiki Maintenance & Parity Skill
