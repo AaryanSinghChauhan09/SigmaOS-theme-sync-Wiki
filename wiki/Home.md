@@ -4,7 +4,7 @@ Wiki documentation repository for SigmaOS-theme-sync
 
 ## Overview
 
-`SigmaOS-theme-sync-Wiki` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-sync-Wiki` — Wiki documentation repository for SigmaOS-theme-sync. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
