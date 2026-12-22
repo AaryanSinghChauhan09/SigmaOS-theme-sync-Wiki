@@ -11,7 +11,7 @@
 
 ## 2. Connections
 
-- **Provides:** `wiki-documentation`
+- **Provides:** wiki-documentation
 - **Depends On:** `SigmaOS-theme-sync`
 
 ## 3. AI Agent Rules & Competitor Parity
