@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-theme-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync) — declared dependency
+- [SigmaOS-theme-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync) — SigmaOS-theme-sync — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
